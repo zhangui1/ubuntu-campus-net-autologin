@@ -1,0 +1,12 @@
+[Unit]
+Description=Run campus network auto authentication every 60 seconds
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=60s
+AccuracySec=5s
+Persistent=true
+Unit=campus-net.service
+
+[Install]
+WantedBy=timers.target
